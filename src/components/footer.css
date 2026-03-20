@@ -1,0 +1,67 @@
+
+
+panelfooter{
+ display: flex;
+ gap: 10px;
+
+ width: 80%;
+ height: 100%;
+    
+background-color: blanchedalmond
+
+}
+
+
+.footer-items-text {
+    position: absolute;
+    top: 10px;
+    border-bottom: 1px  solid grey;
+    text-align: left;
+}
+
+
+.sosmed { 
+  width: 100px;
+  height: 100px;
+}
+.sosmed img {
+  width: 100%;
+}
+
+.gambarfooter {
+  position : relative;
+  top: 120px;
+  width: 250px;
+  height: 150px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+
+gambarskill img {
+    width : 90%;
+    border-radius: 10px;
+    width: 70%;
+    text-align: left;
+}
+
+.gambarskill {
+    position: relative;
+    top: 120px;
+    width: 250px;
+    height: 150px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.gambarfooter {
+  position: relative;
+  top: 120px;
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+}
+
+.gambarfooter img {
+  width: 90%;
+}

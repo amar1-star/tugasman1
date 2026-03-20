@@ -1,0 +1,45 @@
+.panelportofolio {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background-color:blanchedalmond;
+}
+
+
+.panelportofolio-items-gambar {
+  display: flex;
+  gap: 10px;
+  color: black;
+  width: 80%;
+  height: 100%;
+  text-align: center;
+  background-color:after blanhchedalmond;
+  padding-left: 20px;
+  padding-top: 10px; 
+}
+
+
+.panelportofolio-panelsubjudul {
+  position: absolute;
+  top: 10px;
+  border-bottom: 1px solid grey;
+  width: 70%;
+  text-align: left;
+}
+
+
+
+gambarportofolio{
+ position: relative;
+ top: 120px;
+ width: 250px;
+ height: 150px;
+ border-radius: 20px;
+}
+
+
+.gambarportofolio img{
+ width: 90%;
+ border-radius: 10px;
+}
+

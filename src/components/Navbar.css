@@ -1,0 +1,33 @@
+nav {
+
+  position: relative;
+  height: 50px;
+  align-items: center;
+}
+.judul {
+   position: absolute;
+   left:20px;
+   top: -20px;
+   bottom: 0px;
+   color:  white;
+   font-size: 25px;
+}
+nav ul {
+  list-style-type: none;/* menghilangkan bullet poinnt */
+  margin: 0;
+  padding:0;
+  /*background-color: #333; /* warna background navbar */
+  overflow: hidden;
+}
+
+nav li {
+   float: right; /* Membuat menu berjejer horizontal */
+}
+
+nav li a {
+   display: block;
+   color:  white;
+   text-align: center;
+   padding: 14px 16px;
+   text-decoration: none; /* Menghilangkan garis bawah link */
+}

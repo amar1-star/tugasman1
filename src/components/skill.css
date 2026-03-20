@@ -1,0 +1,66 @@
+.panelskill {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background-color: blanchedalmond;
+}
+
+
+panelskill-items-gambar {
+    display : flex;
+    gap: 10px;
+
+    width: 80%;
+    height: 100%;
+
+    background-color: blanchedalmond;
+    padding-left: 20px;
+    padding-top: 10px
+}
+
+
+.panelskill-panelsubjudul {
+    position: absolute;
+    Top: 10px;
+    height: 300px;
+    background-color: blanchedalmond;
+}
+
+.panelskill-items-gambar{
+    display: flex;
+    gap: 10px;
+
+    width: 80%;
+    height: 100%;
+
+    background-color: blanchedalmond;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+panelskill-panelsubjudul {
+    position: absolute;
+    top: 10px;
+    border-bottom: 1px solid grey;
+    width: 70%;
+    text-align: left;
+}
+
+gambarskill {
+    Position: relative;
+    Top: 120px;
+    width: 250px;
+    height: 150px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.gambarskill img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+gambarskill-a{
+   font-weight: bold;
+   color: grey;
+}
